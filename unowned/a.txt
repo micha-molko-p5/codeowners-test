@@ -1,1 +1,2 @@
 base
+case-6-mixed-by-approver
